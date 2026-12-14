@@ -6,40 +6,57 @@
   <title>Pham Tri Quang</title>
   <meta name="author" content="Pham Tri Quang">
   <meta name="description" content="Pham Tri Quang: robust and efficient Vision-Language-Action models, video world models for robotics, and efficient LLMs.">
-  <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
   <style>
-    a { color: #1772d0; text-decoration: none; }
-    a:focus, a:hover { color: #f09228; text-decoration: none; }
-    body, td, th, tr, p, a, li { font-family: 'Lato', Verdana, Helvetica, sans-serif; font-size: 14px; }
-    body { margin: 0; }
-    strong { font-family: 'Lato', Verdana, Helvetica, sans-serif; font-size: 14px; }
-    .name { font-family: 'Lato', Verdana, Helvetica, sans-serif; font-size: 32px; }
-    .heading { font-family: 'Lato', Verdana, Helvetica, sans-serif; font-size: 22px; }
-    .papertitle { font-family: 'Lato', Verdana, Helvetica, sans-serif; font-size: 14px; font-weight: 700; }
-    .page { width: 100%; max-width: 800px; border: 0; border-spacing: 0; border-collapse: separate; margin: 0 auto; }
+    :root { --paper: #fdfcf7; --ink: #23272a; --muted: #6b6a66; --rule: #e4e0d6; --accent: #165f55; --accent-dark: #0e3f38; --mark: #f4f1e6; --award: #8b0000; }
+    body { margin: 0; background: var(--paper); color: var(--ink); -webkit-font-smoothing: antialiased; }
+    body, td, th, tr, p, a, li { font-family: 'Source Serif 4', Georgia, serif; font-size: 16px; line-height: 1.55; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover, a:focus { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
+    strong { font-weight: 600; }
+    .name { font-family: 'Source Serif 4', Georgia, serif; font-size: 40px; font-weight: 600; letter-spacing: -0.02em; }
+    .heading { font-family: 'Source Serif 4', Georgia, serif; font-size: 23px; font-weight: 600 !important; letter-spacing: -0.01em; }
+    .papertitle { font-family: 'Source Serif 4', Georgia, serif; font-size: 16.5px; font-weight: 600; }
+    .sc { font-variant-caps: all-small-caps; letter-spacing: 0.02em; }
+    .page { width: 100%; max-width: 860px; border: 0; border-spacing: 0; border-collapse: separate; margin: 0 auto; }
     .inner { width: 100%; border: 0; border-spacing: 0; border-collapse: separate; margin: 0 auto; }
-    .hl { background-color: #ffffd0; }
+    .rule { border-bottom: 1px solid var(--rule); padding-bottom: 6px; }
+    .hl { background-color: var(--mark); }
+    tr.hl td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+    span.hl { padding: 0 4px; box-shadow: inset 3px 0 0 var(--accent); }
     .profile { width: 100%; max-width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; }
-    /* paper thumbnails: 160px wide like the original template */
-    .one { width: 160px; height: 120px; position: relative; overflow: hidden; border-radius: 3px; background: #f4f4f4; }
+    .one { width: 160px; height: 120px; position: relative; overflow: hidden; border-radius: 3px; background: #f1efe8; }
     .one img, .one video { width: 100%; height: 100%; display: block; }
     .cover { object-fit: cover; }
     .contain { object-fit: contain; background: #fff; }
-    .ph { display: flex; align-items: center; justify-content: center; color: #9a9a9a; font-size: 12px; border: 1px dashed #c8c8c8; background: #fafafa; box-sizing: border-box; }
-    .ph img { position: absolute; top: 0; left: 0; }
     .two { position: absolute; top: 0; left: 0; opacity: 0; transition: opacity .2s ease-in-out; }
     tr:hover .two { opacity: 1; }
-    .meta { color: #555; }
-    .acc { color: #d9230f; font-weight: 700; }
+    /* small sans for metadata: authors, venue, link rows */
+    .paper td:last-child { font-family: 'Source Sans 3', sans-serif; font-size: 15px; color: var(--muted); }
+    .paper td:last-child a, .paper td:last-child strong, .paper td:last-child em { font-family: 'Source Sans 3', sans-serif; font-size: 15px; }
+    .paper td:last-child strong { color: var(--ink); }
+    .paper td:last-child p { font-family: 'Source Serif 4', Georgia, serif; font-size: 15.5px; color: var(--ink); }
+    .paper td:last-child a .papertitle, .paper td:last-child > span.papertitle { color: var(--ink); }
+    .paper td:last-child a:hover .papertitle { color: var(--accent); }
+    .acc { font-family: 'Source Sans 3', sans-serif !important; font-size: 12.5px !important; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--award) !important; }
+    .meta { color: var(--muted); font-size: 14px; }
+    .news { display: grid; grid-template-columns: 6.5rem 1fr; gap: 6px 0; }
+    .news .d { font-family: 'Source Sans 3', sans-serif; font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; padding-top: 2px; }
+    .research li { margin: 6px 0; }
+    .toggle { font-family: 'Source Sans 3', sans-serif; font-size: 14px; color: var(--muted); font-weight: 400; margin-left: 10px; letter-spacing: 0; }
+    .toggle a { font-family: 'Source Sans 3', sans-serif; font-size: 14px; color: var(--muted); }
+    .toggle a.on { color: var(--ink); font-weight: 600; }
+    body.selected tr.more { display: none; }
     .exp td { padding: 6px 20px; vertical-align: top; }
-    .exp .when { white-space: nowrap; text-align: right; color: #555; }
+    .exp .when { white-space: nowrap; text-align: right; color: var(--muted); font-family: 'Source Sans 3', sans-serif; font-size: 14px; }
     ul.honors { margin: 0; padding-left: 20px; }
     ul.honors li { margin: 4px 0; }
     @media (max-width: 640px) {
       .hdr td { display: block; width: auto !important; }
       .hdr .photo { max-width: 180px; margin: 0 auto; }
       .paper td { display: block; width: auto !important; padding: 12px 20px !important; }
-      .one { width: 100%; height: 180px; }
+      .one { width: 100%; height: 220px; }
+      .news { grid-template-columns: 5.5rem 1fr; }
     }
   </style>
 </head>
@@ -52,11 +69,10 @@
     <tr style="padding:0px">
       <td style="padding:2.5%;width:63%;vertical-align:middle">
         <p style="text-align:center"><span class="name">Pham Tri Quang</span></p>
-        <p>I'm a senior Computer Science undergraduate at <a href="https://hcmut.edu.vn/">Ho Chi Minh City University of Technology (HCMUT)</a> and an AI Research Engineer at VinRobotics, where I work on robust and efficient Vision-Language-Action (VLA) models with <a href="https://duyhominhnguyen.github.io/">Duy M. H. Nguyen</a> and <a href="https://anindex.github.io/">An Thai Le</a>.</p>
-        <p>I also work on efficient LLMs (Mixture-of-Experts and parameter-efficient fine-tuning) in the URA research group at HCMUT with <a href="https://www.cse.hcmut.edu.vn/qttho">Quan Thanh Tho</a> and <a href="https://experts.deakin.edu.au/2956-truyen-tran">Truyen Tran</a>. In summer 2026 I was a research intern at the <a href="https://www.comp.nus.edu.sg/">National University of Singapore</a> with <a href="https://www.comp.nus.edu.sg/cs/people/atung/">Anthony Tung</a>. Before that, I built path planners for survey drones at CT UAV.</p>
-        <!-- Uncomment if you are applying:
-        <p><strong>I am applying to PhD programs starting Fall 2027.</strong></p>
-        -->
+        <p>Robots don't have an internet of data. Humans do: endless first-person video of hands cooking, fixing and building things. I want to turn that video into robot skill.</p>
+        <p>I work on <strong>data-efficient robot learning</strong>: world models and policies that learn how the world moves from egocentric human video, and then need only a handful of robot demonstrations to act. The questions I care about are which human data actually helps a robot, how far it scales, and what a robot still has to learn on its own.</p>
+        <p>I'm an AI Research Engineer at VinRobotics, working with <a href="https://duyhominhnguyen.github.io/">Duy M. H. Nguyen</a> and <a href="https://anindex.github.io/">An Thai Le</a>, and a senior CS student at <a href="https://hcmut.edu.vn/">HCMUT</a>. Before that, I worked on efficient LLMs with <a href="https://www.cse.hcmut.edu.vn/qttho">Quan Thanh Tho</a> and <a href="https://experts.deakin.edu.au/2956-truyen-tran">Truyen Tran</a>, spent summer 2026 at <a href="https://www.comp.nus.edu.sg/">NUS</a> with <a href="https://www.comp.nus.edu.sg/cs/people/atung/">Anthony Tung</a>, and built drone path planners at CT UAV with <a href="https://vn.linkedin.com/in/manhduy-nguyen">Nguyen Manh Duy</a>.</p>
+        <p>If you're building world models or scaling robot learning, <a href="mailto:quang.phamtri@hcmut.edu.vn">let's talk</a>.</p>
         <p style="text-align:center">
           <a href="mailto:quang.phamtri@hcmut.edu.vn">Email</a> &nbsp;/&nbsp;
           <a href="cv.pdf">CV</a> &nbsp;/&nbsp;
@@ -74,14 +90,37 @@
     </tr>
   </tbody></table>
 
-  <!-- ============ Research intro ============ -->
+  <!-- ============ News ============ -->
   <table class="inner"><tbody>
-    <tr>
-      <td style="padding:20px;width:100%;vertical-align:middle">
-        <h2 class="heading" style="font-weight:400;margin:0 0 8px">Research</h2>
-        <p>I'm interested in robot learning, vision-language-action models, and efficient deep learning. Most of my research is about making robot foundation models keep working when the scene changes, and making them small and fast enough to run on the robot itself. Representative papers are <span class="hl">highlighted</span>.</p>
-      </td>
-    </tr>
+    <tr><td style="padding:20px 20px 0">
+      <h2 class="heading rule" style="margin:0 0 12px">News</h2>
+      <div class="news">
+        <div class="d">Dec 2026</div><div><a href="https://arxiv.org/abs/2612.09378">Robo3DSG</a>, a benchmark for spatial understanding in VLAs, is on arXiv.</div>
+        <div class="d">Nov 2026</div><div><a href="https://roboworm.github.io/roboworm/">RoboWorM</a> is a <span class="acc">Spotlight</span> at the CoRL 2026 workshop <em>Do Robots Need World Models?</em></div>
+        <div class="d">Nov 2026</div><div><a href="https://uark-aicv.github.io/PhyDEX/">PhyDEX</a>, a benchmark for physical reasoning in VLAs, is on arXiv.</div>
+        <div class="d">Oct 2026</div><div><a href="https://aclanthology.org/2026.emnlp-main.726/">SIMPA</a> is out at EMNLP 2026 (Main). <a href="https://retrieve2act.github.io/r2a/">R2A</a> and <a href="https://roboworm.github.io/roboworm/">RoboWorM</a> are on arXiv.</div>
+        <div class="d">Jun 2026</div><div>Summer research internship at NUS with Anthony Tung.</div>
+        <div class="d">Mar 2026</div><div>Joined VinRobotics as an AI Research Engineer.</div>
+      </div>
+    </td></tr>
+  </tbody></table>
+
+  <!-- ============ Research ============ -->
+  <table class="inner"><tbody>
+    <tr><td style="padding:28px 20px 0">
+      <h2 class="heading rule" style="margin:0 0 10px">Research</h2>
+      <p style="margin:0 0 4px">Three questions drive my work:</p>
+      <ul class="research" style="margin:0;padding-left:20px">
+        <li><strong>Learning from humans.</strong> What can a robot learn from first-person human video, and what transfers across embodiments?</li>
+        <li><strong>Scaling smart.</strong> Which data is worth collecting? Choosing the right demonstrations can beat collecting more of them.</li>
+        <li><strong>World models as teachers.</strong> Using learned world models to plan, to evaluate policies, and to replace expensive robot rollouts.</li>
+      </ul>
+    </td></tr>
+    <tr><td style="padding:28px 20px 0">
+      <h2 class="heading rule" style="margin:0">Publications
+        <span class="toggle">[ <a href="#" id="t-sel" class="on">selected</a> | <a href="#" id="t-all">all</a> ]</span></h2>
+      <p class="meta" style="margin:8px 0 0">Representative papers are <span class="hl">highlighted</span>. * equal contribution.</p>
+    </td></tr>
   </tbody></table>
 
   <!-- ============ Papers ============ -->
@@ -117,7 +156,7 @@
         </div>
       </td>
       <td style="padding:20px;width:75%;vertical-align:middle">
-        <a href="https://aclanthology.org/2026.emnlp-main.726/"><span class="papertitle">SIMPA: Restricting What Experts See, Not What They Produce, in MoE-PEFT</span></a>
+        <a href="https://aclanthology.org/2026.emnlp-main.726/"><span class="papertitle">S<span class="sc">IMPA</span>: Restricting What Experts See, Not What They Produce, in MoE-PEFT</span></a>
         <br>
         <strong>Pham Tri Quang</strong>, Khoa Tran, Giang Do, Hung Le, Truyen Tran, Tho Quan
         <br>
@@ -138,7 +177,7 @@
         </div>
       </td>
       <td style="padding:20px;width:75%;vertical-align:middle">
-        <a href="https://roboworm.github.io/roboworm/"><span class="papertitle">RoboWorM: Evaluating Movement Realism, Consistency and Acceleration Effects in Embodied Video World Models</span></a>
+        <a href="https://roboworm.github.io/roboworm/"><span class="papertitle">R<span class="sc">obo</span>W<span class="sc">or</span>M: Evaluating Movement Realism, Consistency and Acceleration Effects in Embodied Video World Models</span></a>
         <br>
         Doanh Le Thien*, Viet-Thanh Nguyen*, <strong>Pham Tri Quang</strong>*, &hellip;, Gim Hee Lee, James Zou, Jan Peters, Duy M. H. Nguyen, Ngo Anh Vien
         <br>
@@ -154,14 +193,14 @@
       </td>
     </tr>
 
-    <tr>
+    <tr class="more">
       <td style="padding:20px;width:25%;vertical-align:middle">
         <div class="one">
           <video class="cover" src="images/equivla.mp4" poster="images/equivla.jpg" autoplay muted loop playsinline></video>
         </div>
       </td>
       <td style="padding:20px;width:75%;vertical-align:middle">
-        <a href="https://equivla.github.io/"><span class="papertitle">EquiVLA: A General Framework for Rotationally Equivariant Vision-Language-Action Models</span></a>
+        <a href="https://equivla.github.io/"><span class="papertitle">E<span class="sc">qui</span>VLA: A General Framework for Rotationally Equivariant Vision-Language-Action Models</span></a>
         <br>
         Thien-Loc Ha, Quang-Tan Nguyen, &hellip;, <strong>Pham Tri Quang</strong>, &hellip;, Duy M. H. Nguyen, An Thai Le, Ngo Anh Vien
         <br>
@@ -173,14 +212,14 @@
       </td>
     </tr>
 
-    <tr>
+    <tr class="more">
       <td style="padding:20px;width:25%;vertical-align:middle">
         <div class="one">
           <video class="cover" src="images/robo3dsg.mp4" poster="images/robo3dsg.jpg" autoplay muted loop playsinline></video>
         </div>
       </td>
       <td style="padding:20px;width:75%;vertical-align:middle">
-        <a href="https://robo3dsg.github.io/"><span class="papertitle">Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models</span></a>
+        <a href="https://robo3dsg.github.io/"><span class="papertitle">R<span class="sc">obo</span>3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models</span></a>
         <br>
         Huy Hoang Nguyen, Truong Thanh Nguyen, Doanh Le Thien, <strong>Pham Tri Quang</strong>, &hellip;, Duy M. H. Nguyen, Vien Anh Ngo, Ngan Le
         <br>
@@ -194,14 +233,14 @@
       </td>
     </tr>
 
-    <tr>
+    <tr class="more">
       <td style="padding:20px;width:25%;vertical-align:middle">
         <div class="one">
           <video class="cover" src="images/phydex.mp4" poster="images/phydex.jpg" autoplay muted loop playsinline></video>
         </div>
       </td>
       <td style="padding:20px;width:75%;vertical-align:middle">
-        <a href="https://uark-aicv.github.io/PhyDEX/"><span class="papertitle">PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity</span></a>
+        <a href="https://uark-aicv.github.io/PhyDEX/"><span class="papertitle">P<span class="sc">hy</span>DEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity</span></a>
         <br>
         Hao Vo*, Taisei Hanyu*, Yuki Ikebe*, <strong>Pham Tri Quang</strong>, &hellip;, Duy M. H. Nguyen, Anh Nguyen, Ngan Le
         <br>
@@ -215,14 +254,14 @@
       </td>
     </tr>
 
-    <tr>
+    <tr class="more">
       <td style="padding:20px;width:25%;vertical-align:middle">
         <div class="one">
           <img class="contain" src="images/slide2vid.jpg" alt="Slide2Vid pipeline">
         </div>
       </td>
       <td style="padding:20px;width:75%;vertical-align:middle">
-        <span class="papertitle">Slide2Vid: Dynamic Video Generation from Static Presentations through Sequential Contextual Refinement</span>
+        <span class="papertitle">S<span class="sc">lide</span>2V<span class="sc">id</span>: Dynamic Video Generation from Static Presentations through Sequential Contextual Refinement</span>
         <br>
         <strong>Quang Pham</strong>, Vinh Vu, Anh Nguyen, Thien Pham, Tho Quan
         <br>
@@ -230,7 +269,7 @@
       </td>
     </tr>
 
-    <tr>
+    <tr class="more">
       <td style="padding:20px;width:25%;vertical-align:middle"></td>
       <td style="padding:20px;width:75%;vertical-align:middle">
         <span class="papertitle">A Comprehensive Review on Data-Driven Methods of Lithium-ion Batteries State-of-Health Forecasting</span>
@@ -241,7 +280,7 @@
       </td>
     </tr>
 
-    <tr>
+    <tr class="more">
       <td style="padding:20px;width:25%;vertical-align:middle"></td>
       <td style="padding:20px;width:75%;vertical-align:middle">
         <span class="papertitle">Towards Multiple-View Nested Graph Convolutional Networks for Stable and Robust Lithium-ion Battery Forecasting</span>
@@ -254,13 +293,10 @@
 
   </tbody></table>
 
-  <table class="inner"><tbody>
-    <tr><td style="padding:0 20px 10px"><p class="meta">* equal contribution</p></td></tr>
-  </tbody></table>
 
   <!-- ============ Experience ============ -->
   <table class="inner"><tbody>
-    <tr><td style="padding:20px 20px 6px"><h2 class="heading" style="font-weight:400;margin:0">Experience</h2></td></tr>
+    <tr><td style="padding:20px 20px 6px"><h2 class="heading rule" style="margin:0">Experience</h2></td></tr>
   </tbody></table>
   <table class="inner exp"><tbody>
     <tr>
@@ -276,14 +312,14 @@
       <td class="when">Sep 2023 &ndash; present</td>
     </tr>
     <tr>
-      <td><strong>CT UAV</strong><br>Junior AI Engineer, path planning for autonomous survey drones</td>
+      <td><strong>CT UAV</strong><br>Junior AI Engineer with <a href="https://vn.linkedin.com/in/manhduy-nguyen">Nguyen Manh Duy</a>, path planning for autonomous survey drones</td>
       <td class="when">Jun &ndash; Dec 2025</td>
     </tr>
   </tbody></table>
 
   <!-- ============ Honors ============ -->
   <table class="inner"><tbody>
-    <tr><td style="padding:20px 20px 6px"><h2 class="heading" style="font-weight:400;margin:0">Honors</h2></td></tr>
+    <tr><td style="padding:20px 20px 6px"><h2 class="heading rule" style="margin:0">Honors</h2></td></tr>
     <tr><td style="padding:0 20px 10px">
       <ul class="honors">
         <li>NUS Summer Research Internship, 2026</li>
@@ -306,5 +342,12 @@
   </tbody></table>
 
 </td></tr></tbody></table>
+<script>
+  const b = document.body, sel = document.getElementById('t-sel'), all = document.getElementById('t-all');
+  function show(selected) { b.classList.toggle('selected', selected); sel.classList.toggle('on', selected); all.classList.toggle('on', !selected); }
+  sel.onclick = e => { e.preventDefault(); show(true); };
+  all.onclick = e => { e.preventDefault(); show(false); };
+  show(true);
+</script>
 </body>
 </html>
