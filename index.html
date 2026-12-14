@@ -50,7 +50,6 @@
     .toggle { font-family: 'Source Sans 3', sans-serif; font-size: 14px; color: var(--muted); font-weight: 400; margin-left: 10px; letter-spacing: 0; }
     .toggle a { font-family: 'Source Sans 3', sans-serif; font-size: 14px; color: var(--muted); }
     .toggle a.on { color: var(--ink); font-weight: 600; }
-    body.selected tr.more { display: none; }
     .exp td { padding: 6px 20px; vertical-align: top; }
     .exp .when { white-space: nowrap; text-align: right; color: var(--muted); font-family: 'Source Sans 3', sans-serif; font-size: 14px; }
     ul.honors { margin: 0; padding-left: 20px; }
@@ -121,8 +120,7 @@
       </ul>
     </td></tr>
     <tr><td style="padding:28px 20px 0">
-      <h2 class="heading rule" style="margin:0">Publications
-        <span class="toggle">[ <a href="#" id="t-sel" class="on">selected</a> | <a href="#" id="t-all">all</a> ]</span></h2>
+      <h2 class="heading rule" style="margin:0">Publications</h2>
       <p class="meta" style="margin:8px 0 0">Representative papers are <span class="hl">highlighted</span>. * equal contribution.</p>
     </td></tr>
   </tbody></table>
@@ -197,7 +195,7 @@
       </td>
     </tr>
 
-    <tr class="more">
+    <tr>
       <td style="padding:20px;width:25%;vertical-align:middle">
         <div class="one">
           <video class="cover" src="images/equivla.mp4" poster="images/equivla.jpg" autoplay muted loop playsinline></video>
@@ -216,7 +214,7 @@
       </td>
     </tr>
 
-    <tr class="more">
+    <tr>
       <td style="padding:20px;width:25%;vertical-align:middle">
         <div class="one">
           <video class="cover" src="images/robo3dsg.mp4" poster="images/robo3dsg.jpg" autoplay muted loop playsinline></video>
@@ -237,7 +235,7 @@
       </td>
     </tr>
 
-    <tr class="more">
+    <tr>
       <td style="padding:20px;width:25%;vertical-align:middle">
         <div class="one">
           <video class="cover" src="images/phydex.mp4" poster="images/phydex.jpg" autoplay muted loop playsinline></video>
@@ -258,7 +256,7 @@
       </td>
     </tr>
 
-    <tr class="more">
+    <tr>
       <td style="padding:20px;width:25%;vertical-align:middle">
         <div class="one">
           <img class="contain" src="images/slide2vid.jpg" alt="Slide2Vid pipeline">
@@ -273,7 +271,7 @@
       </td>
     </tr>
 
-    <tr class="more">
+    <tr>
       <td style="padding:20px;width:25%;vertical-align:middle"></td>
       <td style="padding:20px;width:75%;vertical-align:middle">
         <span class="papertitle">A Comprehensive Review on Data-Driven Methods of Lithium-ion Batteries State-of-Health Forecasting</span>
@@ -284,7 +282,7 @@
       </td>
     </tr>
 
-    <tr class="more">
+    <tr>
       <td style="padding:20px;width:25%;vertical-align:middle"></td>
       <td style="padding:20px;width:75%;vertical-align:middle">
         <span class="papertitle">Towards Multiple-View Nested Graph Convolutional Networks for Stable and Robust Lithium-ion Battery Forecasting</span>
@@ -346,12 +344,5 @@
   </tbody></table>
 
 </td></tr></tbody></table>
-<script>
-  const b = document.body, sel = document.getElementById('t-sel'), all = document.getElementById('t-all');
-  function show(selected) { b.classList.toggle('selected', selected); sel.classList.toggle('on', selected); all.classList.toggle('on', !selected); }
-  sel.onclick = e => { e.preventDefault(); show(true); };
-  all.onclick = e => { e.preventDefault(); show(false); };
-  show(true);
-</script>
 </body>
 </html>
