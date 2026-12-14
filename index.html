@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pham Tri Quang</title>
+  <meta name="author" content="Pham Tri Quang">
+  <meta name="description" content="Pham Tri Quang: robust and efficient Vision-Language-Action models, video world models for robotics, and efficient LLMs.">
+  <meta property="og:title" content="Pham Tri Quang">
+  <meta property="og:description" content="Robust and efficient VLA models, video world models for robotics, efficient LLMs.">
+  <meta property="og:image" content="images/profile.jpg">
+  <link rel="icon" href="images/profile.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fbfbfd; --card: #ffffff; --text: #1d1d1f; --muted: #6e6e73; --line: #e6e6eb;
+      --accent: #2563eb; --accent2: #7c3aed; --hl: #f5f8ff; --hl-line: #dbe6ff; --thumb: #f1f1f4;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0c10; --card: #13151b; --text: #ececf1; --muted: #9a9aa5; --line: #262833;
+        --accent: #6ea8ff; --accent2: #b38bff; --hl: #121a2b; --hl-line: #23345a; --thumb: #1b1d24;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.6 'Inter', system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 56px 24px 40px; }
+
+    /* ---------- header ---------- */
+    .hero { display: grid; grid-template-columns: 1fr 220px; gap: 40px; align-items: center; }
+    .name { font-size: 44px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; margin: 0 0 6px; }
+    .name span { background: linear-gradient(90deg, var(--accent), var(--accent2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .role { color: var(--muted); font-size: 16px; font-weight: 500; margin: 0 0 18px; }
+    .hero p { margin: 0 0 12px; }
+    .photo { position: relative; width: 220px; height: 220px; border-radius: 50%; padding: 4px; background: conic-gradient(from 200deg, var(--accent), var(--accent2), #ec4899, var(--accent)); }
+    .photo img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; border: 4px solid var(--bg); }
+    .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .btn { display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font-size: 14px; font-weight: 500; transition: transform .15s, border-color .15s, box-shadow .15s; }
+    .btn:hover { text-decoration: none; border-color: var(--accent); transform: translateY(-1px); box-shadow: 0 4px 14px rgba(37, 99, 235, .15); }
+    .btn svg { width: 16px; height: 16px; fill: currentColor; }
+    .btn.primary { background: linear-gradient(90deg, var(--accent), var(--accent2)); color: #fff; border-color: transparent; }
+
+    /* ---------- sections ---------- */
+    h2 { font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 56px 0 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+    .intro { margin: 0 0 8px; }
+    .hlmark { background: var(--hl); border: 1px solid var(--hl-line); padding: 0 6px; border-radius: 4px; }
+
+    /* ---------- papers ---------- */
+    .paper { display: grid; grid-template-columns: 240px 1fr; gap: 24px; padding: 18px; margin: 0 -18px 6px; border-radius: 14px; border: 1px solid transparent; transition: background .2s, border-color .2s; }
+    .paper.star { background: var(--hl); border-color: var(--hl-line); }
+    .paper:hover { border-color: var(--line); }
+    .thumb { position: relative; width: 240px; aspect-ratio: 4 / 3; border-radius: 10px; overflow: hidden; background: var(--thumb); cursor: zoom-in; box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 6px 18px rgba(0,0,0,.08); }
+    .thumb img, .thumb video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s ease, opacity .25s ease; }
+    .thumb.fig { background: #fff; }
+    .thumb.fig img { object-fit: contain; padding: 6px; }
+    .paper:hover .thumb img, .paper:hover .thumb video { transform: scale(1.04); }
+    .thumb .alt { opacity: 0; }
+    .paper:hover .thumb .alt { opacity: 1; }
+    .tag { position: absolute; left: 8px; bottom: 8px; z-index: 2; font-size: 11px; font-weight: 600; color: #fff; background: rgba(0,0,0,.55); padding: 2px 8px; border-radius: 999px; backdrop-filter: blur(4px); }
+    .ptitle { font-size: 16px; font-weight: 700; line-height: 1.35; color: var(--text); display: block; margin-bottom: 4px; }
+    a.ptitle:hover { color: var(--accent); text-decoration: none; }
+    .authors { font-size: 14px; color: var(--muted); margin: 0 0 6px; }
+    .authors b { color: var(--text); font-weight: 600; }
+    .venue { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 10px; border-radius: 999px; margin-right: 6px; }
+    .venue.acc { color: #fff; background: linear-gradient(90deg, #059669, #10b981); }
+    .venue.rev { color: var(--muted); border: 1px solid var(--line); background: var(--card); }
+    .plinks { display: inline-flex; flex-wrap: wrap; gap: 6px; vertical-align: middle; }
+    .plinks a { font-size: 12px; font-weight: 600; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); }
+    .plinks a:hover { text-decoration: none; border-color: var(--accent); }
+    .tldr { font-size: 14px; margin: 10px 0 0; }
+    .eq { font-size: 13px; color: var(--muted); margin: 4px 0 0; }
+    .other { margin: 0; padding-left: 20px; }
+    .other li { margin: 0 0 10px; font-size: 14px; }
+
+    /* ---------- experience / honors ---------- */
+    .exp { display: grid; grid-template-columns: 1fr auto; gap: 2px 20px; padding: 12px 0; border-bottom: 1px dashed var(--line); }
+    .exp:last-child { border-bottom: 0; }
+    .exp .org { font-weight: 700; }
+    .exp .when { color: var(--muted); font-size: 14px; white-space: nowrap; }
+    .exp .what { color: var(--muted); font-size: 14px; grid-column: 1 / -1; }
+    ul.honors { margin: 0; padding-left: 20px; }
+    ul.honors li { margin: 6px 0; }
+    footer { margin-top: 56px; color: var(--muted); font-size: 13px; text-align: center; }
+
+    /* ---------- lightbox ---------- */
+    .lb { position: fixed; inset: 0; z-index: 50; background: rgba(5, 6, 10, .88); display: none; align-items: center; justify-content: center; padding: 4vh 4vw; cursor: zoom-out; backdrop-filter: blur(6px); }
+    .lb.on { display: flex; }
+    .lb img, .lb video { max-width: 100%; max-height: 92vh; border-radius: 10px; background: #fff; box-shadow: 0 20px 60px rgba(0,0,0,.5); }
+
+    /* ---------- reveal on scroll ---------- */
+    .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+
+    .hero > div, .paper > div { min-width: 0; }
+    .authors, .tldr, .hero p { overflow-wrap: anywhere; }
+    @media (max-width: 720px) {
+      .wrap { padding-top: 32px; }
+      .hero { grid-template-columns: 1fr; gap: 20px; }
+      .photo { order: -1; width: 160px; height: 160px; margin: 0 auto; }
+      .name { font-size: 34px; text-align: center; }
+      .role { text-align: center; }
+      .links { justify-content: center; }
+      .paper { grid-template-columns: 1fr; gap: 14px; }
+      .thumb { width: 100%; }
+    }
+  </style>
+</head>
+
+<body>
+<div class="wrap">
+
+  <!-- ============ Header ============ -->
+  <header class="hero">
+    <div>
+      <h1 class="name">Pham <span>Tri Quang</span></h1>
+      <p class="role">AI Research Engineer @ VinRobotics &middot; CS @ HCMUT</p>
+      <p>I'm a senior Computer Science undergraduate at <a href="https://hcmut.edu.vn/">Ho Chi Minh City University of Technology (HCMUT)</a> and an AI Research Engineer at VinRobotics, where I work on robust and efficient Vision-Language-Action (VLA) models with <a href="https://duyhominhnguyen.github.io/">Duy M. H. Nguyen</a> and <a href="https://www.ias.informatik.tu-darmstadt.de/Team/AnThaiLe">An Thai Le</a>.</p>
+      <p>I also work on efficient LLMs (Mixture-of-Experts and parameter-efficient fine-tuning) in the URA research group at HCMUT with <a href="https://www.cse.hcmut.edu.vn/qttho">Quan Thanh Tho</a> and <a href="https://experts.deakin.edu.au/2956-truyen-tran">Truyen Tran</a>. In summer 2026 I was a research intern at the <a href="https://www.comp.nus.edu.sg/">National University of Singapore</a> with <a href="https://www.comp.nus.edu.sg/cs/people/atung/">Anthony Tung</a>. Before that, I built path planners for survey drones at CT UAV.</p>
+      <!-- Uncomment if you are applying:
+      <p><strong>I am applying to PhD programs starting Fall 2027.</strong></p>
+      -->
+      <div class="links">
+        <a class="btn primary" href="cv.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm-1 7V3.5L18.5 9H13zM8 13h8v2H8v-2zm0 4h8v2H8v-2z"/></svg>CV</a>
+        <a class="btn" href="mailto:quang.phamtri@hcmut.edu.vn">
+          <svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>Email</a>
+        <a class="btn" href="https://github.com/triquang26">
+          <svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/quang-pham-405019293/">
+          <svg viewBox="0 0 24 24"><path d="M20.4 2H3.6A1.6 1.6 0 0 0 2 3.6v16.8A1.6 1.6 0 0 0 3.6 22h16.8a1.6 1.6 0 0 0 1.6-1.6V3.6A1.6 1.6 0 0 0 20.4 2zM8 19H5V9h3v10zM6.5 7.7a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5zM19 19h-3v-4.9c0-1.2 0-2.7-1.6-2.7S12.5 12.6 12.5 14V19h-3V9h2.9v1.4c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.7 2 3.7 4.7V19z"/></svg>LinkedIn</a>
+        <a class="btn" href="https://aclanthology.org/people/pham-tri-quang/">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16v2H4V4zm0 4h10v2H4V8zm0 4h16v2H4v-2zm0 4h10v2H4v-2z"/></svg>ACL Anthology</a>
+        <!-- Add when ready:
+        <a class="btn" href="https://scholar.google.com/citations?user=XXXX">Scholar</a>
+        -->
+      </div>
+    </div>
+    <a class="photo" href="images/profile.jpg"><img src="images/profile.jpg" alt="Pham Tri Quang"></a>
+  </header>
+
+  <!-- ============ Research ============ -->
+  <h2>Research</h2>
+  <p class="intro">I'm interested in robot learning, vision-language-action models, and efficient deep learning. Most of my research is about making robot foundation models keep working when the scene changes, and making them small and fast enough to run on the robot itself. Representative papers are <span class="hlmark">highlighted</span>.</p>
+
+  <!-- ============ Publications ============ -->
+  <h2>Publications</h2>
+
+  <div class="paper star reveal">
+    <div class="thumb" data-full="images/r2a_perturbed.jpg">
+      <img src="images/r2a_original.jpg" alt="R2A real robot, original scene">
+      <img class="alt" src="images/r2a_perturbed.jpg" alt="R2A real robot, perturbed scene">
+      <span class="tag">hover: perturbed scene</span>
+    </div>
+    <div>
+      <a class="ptitle" href="https://retrieve2act.github.io/r2a/">Retrieve to Act: Motion Primitive Graph Retrieval for Robust VLA Execution</a>
+      <p class="authors"><b>Pham Tri Quang</b>*, Bao-Ngoc Dao*, Minh Duc Nguyen, Duc-Duy Nguyen, Hung T. Ho, Linh Dang Le, Trong-Bao Ho, Thien-Loc Ha, Tan Q. Nguyen, Tuan Dam, Vu N. Duong, Daniel Sonntag, Ngan Le, Khoa D. Doan, Jan Peters, An Thai Le, Duy M. H. Nguyen, Vien Anh Ngo</p>
+      <span class="venue rev">ICLR 2027 &middot; under review</span>
+      <span class="plinks"><a href="https://retrieve2act.github.io/r2a/">project page</a><a href="https://arxiv.org/abs/2610.37215">arXiv</a></span>
+      <p class="tldr">Frozen VLAs retrieve motion primitives from a graph of their own demonstrations, which makes them robust to visual shifts. Up to +40% success on real robots across GR00T N1.7, &pi;0.5 and StableVLA, with no finetuning.</p>
+    </div>
+  </div>
+
+  <div class="paper star reveal">
+    <div class="thumb fig" data-full="images/simpa.jpg">
+      <img src="images/simpa.jpg" alt="SIMPA architecture">
+    </div>
+    <div>
+      <a class="ptitle" href="https://aclanthology.org/2026.emnlp-main.726/">SIMPA: Restricting What Experts See, Not What They Produce, in MoE-PEFT</a>
+      <p class="authors"><b>Pham Tri Quang</b>, Khoa Tran, Giang Do, Hung Le, Truyen Tran, Tho Quan</p>
+      <span class="venue acc">EMNLP 2026 &middot; Main</span>
+      <span class="plinks"><a href="https://aclanthology.org/2026.emnlp-main.726.pdf">paper</a><a href="https://github.com/triquang26/simpa">code</a></span>
+      <p class="tldr">MoE-LoRA routing collapses because every expert sees the same input. Giving experts magnitude-sparse inputs fixes it: +3.9 over MixDoRA on seven reasoning tasks, matching full fine-tuning on HumanEval and GSM8K, 1.46&times; faster inference with a Triton kernel.</p>
+    </div>
+  </div>
+
+  <div class="paper star reveal">
+    <div class="thumb" data-full="images/roboworm.mp4">
+      <video src="images/roboworm.mp4" poster="images/roboworm.jpg" muted loop playsinline preload="metadata"></video>
+    </div>
+    <div>
+      <a class="ptitle" href="https://roboworm.github.io/roboworm/">RoboWorM: Evaluating Movement Realism, Consistency and Acceleration Effects in Embodied Video World Models</a>
+      <p class="authors">Doanh Le Thien*, Viet-Thanh Nguyen*, <b>Pham Tri Quang</b>*, &hellip;, Gim Hee Lee, James Zou, Jan Peters, Duy M. H. Nguyen, Ngo Anh Vien</p>
+      <span class="venue rev">ICLR 2027 &middot; under review</span>
+      <span class="plinks"><a href="https://roboworm.github.io/roboworm/">project page</a><a href="https://arxiv.org/abs/2610.33807">arXiv</a><a href="https://github.com/cair-vinuni/roboworm">code</a></span>
+      <p class="tldr">A benchmark for robotic video world models: 1,605 real-world episodes across 5 embodiments, two physics metrics that need no VLM judge, and an audit of 9 acceleration methods on 3 world models.</p>
+    </div>
+  </div>
+
+  <div class="paper reveal">
+    <div class="thumb" data-full="images/equivla.mp4">
+      <video src="images/equivla.mp4" poster="images/equivla.jpg" muted loop playsinline preload="metadata"></video>
+      <span class="tag">real robot</span>
+    </div>
+    <div>
+      <a class="ptitle" href="https://equivla.github.io/">EquiVLA: A General Framework for Rotationally Equivariant Vision-Language-Action Models</a>
+      <p class="authors">Thien-Loc Ha, Quang-Tan Nguyen, &hellip;, <b>Pham Tri Quang</b>, &hellip;, Duy M. H. Nguyen, An Thai Le, Ngo Anh Vien</p>
+      <span class="venue acc">RSS 2026 &middot; Diff4RL Workshop</span>
+      <span class="plinks"><a href="https://openreview.net/pdf?id=5i6vkpZXNe">paper</a><a href="https://equivla.github.io/">project page</a></span>
+      <p class="tldr">A VLA that stays correct when the scene is rotated, built from an equivariant perceiver and actor. On a real Mobile ALOHA it raises success from 54% to 72% over the baseline.</p>
+    </div>
+  </div>
+
+  <div class="paper reveal">
+    <div class="thumb" data-full="images/robo3dsg.mp4">
+      <video src="images/robo3dsg.mp4" poster="images/robo3dsg.jpg" muted loop playsinline preload="metadata"></video>
+      <span class="tag">3D scene graph</span>
+    </div>
+    <div>
+      <a class="ptitle" href="https://robo3dsg.github.io/">Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models</a>
+      <p class="authors">Huy Hoang Nguyen, Truong Thanh Nguyen, Doanh Le Thien, <b>Pham Tri Quang</b>, &hellip;, Duy M. H. Nguyen, Vien Anh Ngo, Ngan Le</p>
+      <span class="venue rev">CVPR 2027 &middot; under review</span>
+      <span class="plinks"><a href="https://arxiv.org/abs/2612.09378">arXiv</a><a href="https://robo3dsg.github.io/">project page</a></span>
+      <p class="tldr">A benchmark that tests spatial understanding in VLAs, built from 38k demonstrations. I co-developed the data-generation algorithms and trained the VLA models.</p>
+    </div>
+  </div>
+
+  <div class="paper reveal">
+    <div class="thumb" data-full="images/phydex.mp4">
+      <video src="images/phydex.mp4" poster="images/phydex.jpg" muted loop playsinline preload="metadata"></video>
+    </div>
+    <div>
+      <a class="ptitle" href="https://uark-aicv.github.io/PhyDEX/">PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity</a>
+      <p class="authors">Hao Vo*, Taisei Hanyu*, Yuki Ikebe*, <b>Pham Tri Quang</b>, &hellip;, Duy M. H. Nguyen, Anh Nguyen, Ngan Le</p>
+      <span class="venue rev">CVPR 2027 &middot; under review</span>
+      <span class="plinks"><a href="https://arxiv.org/abs/2611.26565">arXiv</a><a href="https://uark-aicv.github.io/PhyDEX/">project page</a></span>
+      <p class="tldr">A robot arm throws objects into a target, which requires reasoning about mass, center of mass and friction: 35k trajectories across 9 tasks and 100 scenes. I co-developed the data-generation algorithms and trained the VLA models.</p>
+    </div>
+  </div>
+
+  <div class="paper reveal">
+    <div class="thumb fig" data-full="images/slide2vid.jpg">
+      <img src="images/slide2vid.jpg" alt="Slide2Vid pipeline">
+    </div>
+    <div>
+      <span class="ptitle">Slide2Vid: Dynamic Video Generation from Static Presentations through Sequential Contextual Refinement</span>
+      <p class="authors"><b>Quang Pham</b>, Vinh Vu, Anh Nguyen, Thien Pham, Tho Quan</p>
+      <span class="venue acc">MIWAI 2024</span>
+      <p class="tldr">Turns a slide deck into a narrated video: an LLM writes context for batches of slides, then refines each part against its neighbours so the story stays coherent.</p>
+    </div>
+  </div>
+
+  <ul class="other reveal" style="margin-top:14px">
+    <li><b>A Comprehensive Review on Data-Driven Methods of Lithium-ion Batteries State-of-Health Forecasting</b><br>
+      <span class="authors">Thien Pham, Hung Bui, Mao Nguyen, Triet Le, <b>Quang Pham</b>, Vinh Vu, Tho Quan. <em>WIREs Data Mining and Knowledge Discovery</em></span></li>
+    <li><b>Towards Multiple-View Nested Graph Convolutional Networks for Stable and Robust Lithium-ion Battery Forecasting</b><br>
+      <span class="authors">Thien Pham, Hung Bui, Mao Nguyen, Trong Le, Vinh Vu, <b>Quang Pham</b>, Tho Quan. <em>Energy Reports</em></span></li>
+  </ul>
+  <p class="eq">* equal contribution &middot; also published as Quang Pham</p>
+
+  <!-- ============ Experience ============ -->
+  <h2>Experience</h2>
+  <div class="exp reveal">
+    <span class="org">VinRobotics</span><span class="when">Mar 2026 &ndash; present</span>
+    <span class="what">AI Research Engineer: robust and efficient VLA models, compressing VLAs for on-robot deployment on NVIDIA Jetson</span>
+  </div>
+  <div class="exp reveal">
+    <span class="org">National University of Singapore, School of Computing</span><span class="when">Jun &ndash; Sep 2026</span>
+    <span class="what">Summer Research Intern with Anthony Tung: evidence extraction for time-series foundation models (<a href="https://github.com/triquang26/evidence-ai">code</a>, <a href="https://huggingface.co/datasets/twanghcmut/paper2profile">dataset</a>)</span>
+  </div>
+  <div class="exp reveal">
+    <span class="org">URA Research Group, HCMUT</span><span class="when">Sep 2023 &ndash; present</span>
+    <span class="what">Research Assistant: efficient LLMs and Mixture-of-Experts</span>
+  </div>
+  <div class="exp reveal">
+    <span class="org">CT UAV</span><span class="when">Jun &ndash; Dec 2025</span>
+    <span class="what">Junior AI Engineer: 3D and coverage path planning for autonomous survey drones</span>
+  </div>
+
+  <!-- ============ Honors ============ -->
+  <h2>Honors</h2>
+  <ul class="honors reveal">
+    <li>NUS Summer Research Internship, 2026</li>
+    <li>HCMUT Incentive Scholarship, 2026; OISP Scholarship, 2025</li>
+    <li>Third Prize, <a href="https://ura.hcmut.edu.vn/05-12-2024-team-aio_naktho-won-third-prize-at-ho-chi-minh-city-ai-challenge">AI Challenge HCMC 2024</a> (3rd of 780 teams)</li>
+    <li>Top 10 Finalist, Most Technically Advanced Project, RMIT Hack-A-Venture 2024</li>
+  </ul>
+
+  <footer>Website template adapted from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a>.</footer>
+</div>
+
+<div class="lb" id="lb"></div>
+
+<script>
+  // Play thumbnail videos only while they are on screen.
+  const vids = document.querySelectorAll('.thumb video');
+  const vio = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) e.target.play().catch(() => {}); else e.target.pause();
+  }), { threshold: 0.25 });
+  vids.forEach(v => vio.observe(v));
+
+  // Fade sections in as they scroll into view.
+  const rio = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); rio.unobserve(e.target); }
+  }), { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => rio.observe(el));
+
+  // Click a thumbnail to see it large.
+  const lb = document.getElementById('lb');
+  document.querySelectorAll('.thumb[data-full]').forEach(t => t.addEventListener('click', () => {
+    const src = t.dataset.full;
+    lb.innerHTML = src.endsWith('.mp4')
+      ? `<video src="${src}" autoplay muted loop playsinline></video>`
+      : `<img src="${src}" alt="">`;
+    lb.classList.add('on');
+  }));
+  const close = () => { lb.classList.remove('on'); lb.innerHTML = ''; };
+  lb.addEventListener('click', close);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+</script>
+</body>
+</html>
