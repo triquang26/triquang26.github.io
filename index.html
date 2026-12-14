@@ -8,14 +8,19 @@
   <meta name="description" content="Pham Tri Quang: robust and efficient Vision-Language-Action models, video world models for robotics, and efficient LLMs.">
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
   <style>
-    :root { --paper: #fdfcf7; --ink: #23272a; --muted: #6b6a66; --rule: #e4e0d6; --accent: #0b7262; --accent-dark: #064e43; --mark: #f4f1e6; --award: #8b0000; }
+    :root { --paper: #fdfcf7; --ink: #23272a; --muted: #6b6a66; --rule: #e4e0d6; --accent: #0b7262; --accent-dark: #064e43; --navy: #27466e; --clay: #a9502a; --plum: #6b3d68; --mark: #f4f1e6; --award: #8b0000; }
     body { margin: 0; background: var(--paper); color: var(--ink); -webkit-font-smoothing: antialiased; }
     body, td, th, tr, p, a, li { font-family: 'Source Serif 4', Georgia, serif; font-size: 16px; line-height: 1.55; }
     a { color: var(--accent); text-decoration: none; }
     a:hover, a:focus { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
     strong { font-weight: 600; }
     .bio a, .news a { font-weight: 600; }
-    .key { color: var(--accent); font-weight: 600; }
+    .key { color: var(--clay); font-weight: 600; }
+    .org, a.org { color: var(--navy); font-weight: 600; }
+    .research li:nth-child(1) strong { color: var(--clay) !important; }
+    .research li:nth-child(2) strong { color: var(--navy) !important; }
+    .research li:nth-child(3) strong { color: var(--accent) !important; }
+    .news .d { color: var(--plum) !important; }
     .name { font-family: 'Source Serif 4', Georgia, serif; font-size: 40px; font-weight: 600; letter-spacing: -0.02em; }
     .heading { font-family: 'Source Serif 4', Georgia, serif; font-size: 23px; font-weight: 600 !important; letter-spacing: -0.01em; }
     .papertitle { font-family: 'Source Serif 4', Georgia, serif; font-size: 16.5px; font-weight: 600; }
@@ -38,9 +43,9 @@
     .paper td:last-child a, .paper td:last-child strong, .paper td:last-child em { font-family: 'Source Sans 3', sans-serif; font-size: 15px; }
     .paper td:last-child strong { color: var(--ink); }
     .paper td:last-child p { font-family: 'Source Serif 4', Georgia, serif; font-size: 15.5px; color: var(--ink); }
-    .paper td:last-child a .papertitle { color: var(--accent); }
+    .paper td:last-child a .papertitle { color: var(--navy); }
     .paper td:last-child > span.papertitle { color: var(--ink); }
-    .paper td:last-child a:hover .papertitle { color: var(--accent-dark); }
+    .paper td:last-child a:hover .papertitle { color: var(--accent); }
     .acc { font-family: 'Source Sans 3', sans-serif !important; font-size: 12.5px !important; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--award) !important; }
     .meta { color: var(--muted); font-size: 14px; }
     .news { display: grid; grid-template-columns: 6.5rem 1fr; gap: 6px 0; }
@@ -71,7 +76,7 @@
         <p style="text-align:center"><span class="name">Pham Tri Quang</span></p>
         <div class="bio"><p>Robots don't have an internet of data. Humans do: endless first-person video of hands cooking, fixing and building things. <strong>I want to turn that video into robot skill.</strong></p>
         <p>I work on <span class="key">data-efficient robot learning</span>: <span class="key">world models</span> and policies that learn how the world moves from <span class="key">egocentric human video</span>, and then need only <span class="key">a handful of robot demonstrations</span> to act. The questions I care about are which human data actually helps a robot, how far it scales, and what a robot still has to learn on its own.</p>
-        <p>I'm an AI Research Engineer at VinRobotics, working with <a href="https://duyhominhnguyen.github.io/">Dr. Duy M. H. Nguyen</a> (DFKI) and <a href="https://anindex.github.io/">Prof. An Thai Le</a>, and a senior CS student at <a href="https://hcmut.edu.vn/">HCMUT</a>. Before that, I worked on efficient LLMs with <a href="https://www.cse.hcmut.edu.vn/qttho">Assoc. Prof. Quan Thanh Tho</a> (HCMUT) and <a href="https://experts.deakin.edu.au/2956-truyen-tran">Prof. Truyen Tran</a> (Deakin University), spent summer 2026 at <a href="https://www.comp.nus.edu.sg/">NUS</a> with <a href="https://www.comp.nus.edu.sg/cs/people/atung/">Prof. Anthony Tung</a>, and built drone path planners at CT UAV with <a href="https://vn.linkedin.com/in/manhduy-nguyen">Dr. Nguyen Manh Duy</a>.</p>
+        <p>I'm an AI Research Engineer at <span class="org">VinRobotics</span>, working with <a href="https://duyhominhnguyen.github.io/">Dr. Duy M. H. Nguyen</a> (DFKI) and <a href="https://anindex.github.io/">Prof. An Thai Le</a>, and a senior CS student at <a class="org" href="https://hcmut.edu.vn/">HCMUT</a>. Before that, I worked on efficient LLMs with <a href="https://www.cse.hcmut.edu.vn/qttho">Assoc. Prof. Quan Thanh Tho</a> (HCMUT) and <a href="https://experts.deakin.edu.au/2956-truyen-tran">Prof. Truyen Tran</a> (Deakin University), spent summer 2026 at <a class="org" href="https://www.comp.nus.edu.sg/">NUS</a> with <a href="https://www.comp.nus.edu.sg/cs/people/atung/">Prof. Anthony Tung</a>, and built drone path planners at <span class="org">CT UAV</span> with <a href="https://vn.linkedin.com/in/manhduy-nguyen">Dr. Nguyen Manh Duy</a>.</p>
         <p>If you're building world models or scaling robot learning, <a href="mailto:quang.phamtri@hcmut.edu.vn">let's talk</a>.</p></div>
         <p style="text-align:center">
           <a href="mailto:quang.phamtri@hcmut.edu.vn">Email</a> &nbsp;/&nbsp;
