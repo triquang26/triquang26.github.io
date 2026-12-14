@@ -8,12 +8,14 @@
   <meta name="description" content="Pham Tri Quang: robust and efficient Vision-Language-Action models, video world models for robotics, and efficient LLMs.">
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
   <style>
-    :root { --paper: #fdfcf7; --ink: #23272a; --muted: #6b6a66; --rule: #e4e0d6; --accent: #165f55; --accent-dark: #0e3f38; --mark: #f4f1e6; --award: #8b0000; }
+    :root { --paper: #fdfcf7; --ink: #23272a; --muted: #6b6a66; --rule: #e4e0d6; --accent: #0b7262; --accent-dark: #064e43; --mark: #f4f1e6; --award: #8b0000; }
     body { margin: 0; background: var(--paper); color: var(--ink); -webkit-font-smoothing: antialiased; }
     body, td, th, tr, p, a, li { font-family: 'Source Serif 4', Georgia, serif; font-size: 16px; line-height: 1.55; }
     a { color: var(--accent); text-decoration: none; }
     a:hover, a:focus { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
     strong { font-weight: 600; }
+    .bio a, .news a { font-weight: 600; }
+    .key { color: var(--accent); font-weight: 600; }
     .name { font-family: 'Source Serif 4', Georgia, serif; font-size: 40px; font-weight: 600; letter-spacing: -0.02em; }
     .heading { font-family: 'Source Serif 4', Georgia, serif; font-size: 23px; font-weight: 600 !important; letter-spacing: -0.01em; }
     .papertitle { font-family: 'Source Serif 4', Georgia, serif; font-size: 16.5px; font-weight: 600; }
@@ -36,13 +38,15 @@
     .paper td:last-child a, .paper td:last-child strong, .paper td:last-child em { font-family: 'Source Sans 3', sans-serif; font-size: 15px; }
     .paper td:last-child strong { color: var(--ink); }
     .paper td:last-child p { font-family: 'Source Serif 4', Georgia, serif; font-size: 15.5px; color: var(--ink); }
-    .paper td:last-child a .papertitle, .paper td:last-child > span.papertitle { color: var(--ink); }
-    .paper td:last-child a:hover .papertitle { color: var(--accent); }
+    .paper td:last-child a .papertitle { color: var(--accent); }
+    .paper td:last-child > span.papertitle { color: var(--ink); }
+    .paper td:last-child a:hover .papertitle { color: var(--accent-dark); }
     .acc { font-family: 'Source Sans 3', sans-serif !important; font-size: 12.5px !important; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--award) !important; }
     .meta { color: var(--muted); font-size: 14px; }
     .news { display: grid; grid-template-columns: 6.5rem 1fr; gap: 6px 0; }
     .news .d { font-family: 'Source Sans 3', sans-serif; font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; padding-top: 2px; }
     .research li { margin: 6px 0; }
+    .research strong { color: var(--accent); }
     .toggle { font-family: 'Source Sans 3', sans-serif; font-size: 14px; color: var(--muted); font-weight: 400; margin-left: 10px; letter-spacing: 0; }
     .toggle a { font-family: 'Source Sans 3', sans-serif; font-size: 14px; color: var(--muted); }
     .toggle a.on { color: var(--ink); font-weight: 600; }
@@ -69,10 +73,10 @@
     <tr style="padding:0px">
       <td style="padding:2.5%;width:63%;vertical-align:middle">
         <p style="text-align:center"><span class="name">Pham Tri Quang</span></p>
-        <p>Robots don't have an internet of data. Humans do: endless first-person video of hands cooking, fixing and building things. I want to turn that video into robot skill.</p>
-        <p>I work on <strong>data-efficient robot learning</strong>: world models and policies that learn how the world moves from egocentric human video, and then need only a handful of robot demonstrations to act. The questions I care about are which human data actually helps a robot, how far it scales, and what a robot still has to learn on its own.</p>
+        <div class="bio"><p>Robots don't have an internet of data. Humans do: endless first-person video of hands cooking, fixing and building things. <strong>I want to turn that video into robot skill.</strong></p>
+        <p>I work on <span class="key">data-efficient robot learning</span>: <span class="key">world models</span> and policies that learn how the world moves from <span class="key">egocentric human video</span>, and then need only <span class="key">a handful of robot demonstrations</span> to act. The questions I care about are which human data actually helps a robot, how far it scales, and what a robot still has to learn on its own.</p>
         <p>I'm an AI Research Engineer at VinRobotics, working with <a href="https://duyhominhnguyen.github.io/">Duy M. H. Nguyen</a> and <a href="https://anindex.github.io/">An Thai Le</a>, and a senior CS student at <a href="https://hcmut.edu.vn/">HCMUT</a>. Before that, I worked on efficient LLMs with <a href="https://www.cse.hcmut.edu.vn/qttho">Quan Thanh Tho</a> and <a href="https://experts.deakin.edu.au/2956-truyen-tran">Truyen Tran</a>, spent summer 2026 at <a href="https://www.comp.nus.edu.sg/">NUS</a> with <a href="https://www.comp.nus.edu.sg/cs/people/atung/">Anthony Tung</a>, and built drone path planners at CT UAV with <a href="https://vn.linkedin.com/in/manhduy-nguyen">Nguyen Manh Duy</a>.</p>
-        <p>If you're building world models or scaling robot learning, <a href="mailto:quang.phamtri@hcmut.edu.vn">let's talk</a>.</p>
+        <p>If you're building world models or scaling robot learning, <a href="mailto:quang.phamtri@hcmut.edu.vn">let's talk</a>.</p></div>
         <p style="text-align:center">
           <a href="mailto:quang.phamtri@hcmut.edu.vn">Email</a> &nbsp;/&nbsp;
           <a href="cv.pdf">CV</a> &nbsp;/&nbsp;
