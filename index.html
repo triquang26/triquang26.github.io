@@ -78,14 +78,14 @@
       <td style="padding:2.5%;width:63%;vertical-align:middle">
         <p style="text-align:center"><span class="name">Pham Tri Quang</span></p>
         <p>I am a senior computer science student at <a href="https://hcmut.edu.vn/">HCMUT</a> in Ho Chi Minh City, working with <a href="https://duyhominhnguyen.github.io/">Dr. Duy M. H. Nguyen</a> (DFKI) on robot learning and efficient LLMs.</p>
-        <p>For the past year I have mostly worked on vision-language-action (VLA) models. Some things I did:</p>
+        <p>For the past year I have mostly worked on vision-language-action (VLA) models, from generating simulation data to training, evaluation, and making the models run faster on robots. Some things I did:</p>
         <ul class="made">
-          <li>I helped <b>distill a small VLA from 10 steps to 1 step</b> with self-distillation.</li>
-          <li>I <b>trained different VLA models</b> and tested them on out-of-distribution scenes, which became <a href="https://retrieve2act.github.io/r2a/">R2A</a>.</li>
-          <li>I <b>generated data and trained VLAs to throw objects</b> (<a href="https://uark-aicv.github.io/PhyDEX/">PhyDEX</a>) and to understand spatial relations (<a href="https://robo3dsg.github.io/">Robo3DSG</a>).</li>
-          <li>I <b>built a System 0 controller for dexterous hands</b> with PPO and DAgger (<a href="#system0">project</a>).</li>
-          <li>I also <b>created a state-of-the-art PEFT method</b> for LLMs, <a href="https://aclanthology.org/2026.emnlp-main.726/">SIMPA</a> (<span class="venue">EMNLP 2026</span>).</li>
-          <li>I <b>trained a KV cache compressor</b> that keeps only 5% of the cache (<a href="#quiltkv">QuiltKV</a>).</li>
+          <li>I <b>trained many VLA models</b> for different experiments, including spatial understanding (<a href="https://robo3dsg.github.io/">Robo3DSG</a>) and throwing objects (<a href="https://uark-aicv.github.io/PhyDEX/">PhyDEX</a>), and co-developed the data generation for both benchmarks.</li>
+          <li>I co-led <a href="https://retrieve2act.github.io/r2a/">R2A</a>, which helps VLA models when the scene changes and <b>improves real-robot success by up to 40%</b> without retraining them.</li>
+          <li>I <b>compressed VLA models</b> with pruning, quantization and distillation for NVIDIA Jetson, and helped distill a small one from 10 steps to 1.</li>
+          <li>I <b>built a low-level controller for dexterous hands</b> (<a href="#system0">System 0</a>), trained with PPO in simulation and distilled with DAgger. One policy controls six different hands.</li>
+          <li>I <b>created a state-of-the-art PEFT method</b> for LLMs, <a href="https://aclanthology.org/2026.emnlp-main.726/">SIMPA</a> (first author, <span class="venue">EMNLP 2026</span>), which trains only 2.9% of the parameters.</li>
+          <li>I <b>trained a KV cache compressor</b> for LLMs that keeps only 5% of the cache on long documents (<a href="#quiltkv">QuiltKV</a>).</li>
         </ul>
         <p>I am interested in robot learning in general, especially reinforcement learning, dexterous manipulation, world models, and learning from human video.</p>
         <p>In summer 2026 I was a research intern at <a href="https://www.comp.nus.edu.sg/">NUS</a> with <a href="https://www.comp.nus.edu.sg/cs/people/atung/">Prof. Anthony Tung</a>. Before that I worked on efficient LLMs with <a href="https://experts.deakin.edu.au/2956-truyen-tran">Prof. Truyen Tran</a> (Deakin University), and on path planning for survey drones at CT UAV with <a href="https://vn.linkedin.com/in/manhduy-nguyen">Dr. Nguyen Manh Duy</a>.</p>
