@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pham Tri Quang</title>
+  <meta name="author" content="Pham Tri Quang">
+  <meta name="robots" content="noindex,nofollow,noarchive,noimageindex,nosnippet,noai,noimageai">
+  <meta name="description" content="Pham Tri Quang: robot learning and efficient LLMs.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://triquang26.github.io/">
+  <meta property="og:title" content="Pham Tri Quang">
+  <meta property="og:description" content="Robot learning and efficient LLMs.">
+  <meta property="og:image" content="https://triquang26.github.io/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://triquang26.github.io/images/og.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; background: #fff; color: #111; }
+    body, td, th, tr, p, a, li { font-family: Lato, Verdana, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; }
+    a { color: #1257a8; text-decoration: none; }
+    a:hover, a:focus { color: #b8500b; text-decoration: underline; }
+    .name { font-size: 32px; }
+    .heading { font-size: 22px; font-weight: 400; }
+    .group { font-size: 17px; font-weight: 700; margin: 0; }
+    .papertitle { font-size: 15.5px; font-weight: 700; }
+    .sc { font-variant-caps: all-small-caps; }
+    .page { width: 100%; max-width: 1160px; border: 0; border-spacing: 0; border-collapse: separate; margin: 0 auto; }
+    .inner { width: 100%; border: 0; border-spacing: 0; border-collapse: separate; margin: 0 auto; }
+    .rule { border-bottom: 1px solid #ccc; padding-bottom: 6px; }
+    .profile { width: 100%; max-width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; }
+    .one { width: 160px; height: 120px; position: relative; overflow: hidden; background: #f4f4f4; }
+    .one img, .one video { width: 100%; height: 100%; display: block; }
+    .cover { object-fit: cover; }
+    .contain { object-fit: contain; background: #fff; }
+    .two { position: absolute; top: 0; left: 0; opacity: 0; transition: opacity .2s ease-in-out; }
+    tr:hover .two { opacity: 1; }
+    .wide { width: 100%; display: block; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid #ddd; box-sizing: border-box; }
+    .cols { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 0 28px; align-items: start; }
+    .side { padding: 20px 20px 0; }
+    .project { margin: 14px 0 30px; }
+    .project .papertitle { display: inline-block; margin-top: 10px; line-height: 1.35; }
+    .project p { margin: 8px 0 0; }
+    ul.made { margin: 0; padding-left: 20px; }
+    ul.made li { margin: 6px 0; }
+    @media (min-width: 941px) and (min-height: 1360px) { .side { position: sticky; top: 0; } }
+    .paper p { margin: 8px 0 0; }
+    .venue { color: #b31b1b; font-weight: 700; }
+    .meta { color: #555; font-size: 14px; }
+    .news { display: grid; grid-template-columns: 6rem 1fr; gap: 5px 0; }
+    .news .d { color: #555; font-variant-numeric: tabular-nums; }
+    .exp td { padding: 6px 20px; vertical-align: top; }
+    .exp .when { white-space: nowrap; text-align: right; color: #555; }
+    ul.honors { margin: 0; padding-left: 20px; }
+    ul.honors li { margin: 4px 0; }
+    @media (max-width: 940px) {
+      .page { max-width: 760px; }
+      .cols { grid-template-columns: minmax(0, 1fr); }
+      .side { order: -1; }
+    }
+    @media (max-width: 640px) {
+      .hdr td { display: block; width: auto !important; }
+      .hdr .photo { max-width: 180px; margin: 0 auto; }
+      .paper td { display: block; width: auto !important; padding: 12px 20px !important; }
+      .one { width: 100%; height: 220px; }
+      .news { grid-template-columns: 5.5rem 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+<table class="page"><tbody><tr style="padding:0px"><td style="padding:0px">
+
+  <table class="inner hdr"><tbody>
+    <tr style="padding:0px">
+      <td style="padding:2.5%;width:63%;vertical-align:middle">
+        <p style="text-align:center"><span class="name">Pham Tri Quang</span></p>
+        <p>I am a senior computer science student at <a href="https://hcmut.edu.vn/">HCMUT</a> in Ho Chi Minh City, working with <a href="https://duyhominhnguyen.github.io/">Dr. Duy M. H. Nguyen</a> (DFKI) on robot learning and efficient LLMs.</p>
+        <p>For the past year I have mostly worked on vision-language-action (VLA) models. Some things I did:</p>
+        <ul class="made">
+          <li>I helped <b>distill a small VLA from 10 steps to 1 step</b> with self-distillation.</li>
+          <li>I <b>trained different VLA models</b> and tested them on out-of-distribution scenes, which became <a href="https://retrieve2act.github.io/r2a/">R2A</a>.</li>
+          <li>I <b>generated data and trained VLAs to throw objects</b> (<a href="https://uark-aicv.github.io/PhyDEX/">PhyDEX</a>) and to understand spatial relations (<a href="https://robo3dsg.github.io/">Robo3DSG</a>).</li>
+          <li>I <b>built a System 0 controller for dexterous hands</b> with PPO and DAgger (<a href="#system0">project</a>).</li>
+          <li>I also <b>created a state-of-the-art PEFT method</b> for LLMs, <a href="https://aclanthology.org/2026.emnlp-main.726/">SIMPA</a> (<span class="venue">EMNLP 2026</span>).</li>
+          <li>I <b>trained a KV cache compressor</b> that keeps only 5% of the cache (<a href="#quiltkv">QuiltKV</a>).</li>
+        </ul>
+        <p>I am interested in robot learning in general, especially reinforcement learning, dexterous manipulation, world models, and learning from human video.</p>
+        <p>In summer 2026 I was a research intern at <a href="https://www.comp.nus.edu.sg/">NUS</a> with <a href="https://www.comp.nus.edu.sg/cs/people/atung/">Prof. Anthony Tung</a>. Before that I worked on efficient LLMs with <a href="https://experts.deakin.edu.au/2956-truyen-tran">Prof. Truyen Tran</a> (Deakin University), and on path planning for survey drones at CT UAV with <a href="https://vn.linkedin.com/in/manhduy-nguyen">Dr. Nguyen Manh Duy</a>.</p>
+        <p style="text-align:center">
+          <a href="mailto:quang.phamtri@hcmut.edu.vn">Email</a> &nbsp;/&nbsp;
+          <a href="cv.pdf">CV</a> &nbsp;/&nbsp;
+          <a href="https://aclanthology.org/people/pham-tri-quang/">ACL Anthology</a> &nbsp;/&nbsp;
+          <a href="https://github.com/triquang26">GitHub</a> &nbsp;/&nbsp;
+          <a href="https://www.linkedin.com/in/quang-pham-405019293/">LinkedIn</a>
+        </p>
+      </td>
+      <td style="padding:2.5%;width:37%;max-width:37%">
+        <div class="photo"><a href="images/profile.jpg"><img class="profile" alt="profile photo" src="images/profile.jpg" onerror="this.closest('td').remove()"></a></div>
+      </td>
+    </tr>
+  </tbody></table>
+
+  <div class="cols"><div class="main">
+
+  <table class="inner"><tbody>
+    <tr><td style="padding:20px 20px 0">
+      <h2 class="heading rule" style="margin:0 0 12px">News</h2>
+      <div class="news">
+        <div class="d">Dec 2026</div><div>New project pages: a <a href="#system0">System 0 for robot hands</a> and <a href="#quiltkv">QuiltKV</a>.</div>
+        <div class="d">Dec 2026</div><div><a href="https://arxiv.org/abs/2612.09378">Robo3DSG</a>, a benchmark for spatial understanding in VLAs, is on arXiv.</div>
+        <div class="d">Nov 2026</div><div><a href="https://roboworm.github.io/roboworm/">RoboWorM</a> is a <span class="venue">spotlight</span> at the <span class="venue">CoRL 2026</span> workshop <em>Do Robots Need World Models?</em></div>
+        <div class="d">Nov 2026</div><div><a href="https://uark-aicv.github.io/PhyDEX/">PhyDEX</a>, a benchmark for physical reasoning in VLAs, is on arXiv.</div>
+        <div class="d">Oct 2026</div><div><a href="https://aclanthology.org/2026.emnlp-main.726/">SIMPA</a> is out at <span class="venue">EMNLP 2026</span> (Main). <a href="https://retrieve2act.github.io/r2a/">R2A</a> and <a href="https://roboworm.github.io/roboworm/">RoboWorM</a> are on arXiv.</div>
+        <div class="d">Jun 2026</div><div>Summer research internship at NUS with Prof. Anthony Tung.</div>
+        <div class="d">Mar 2026</div><div>Joined VinRobotics as an AI Research Engineer.</div>
+      </div>
+    </td></tr>
+  </tbody></table>
+
+  <table class="inner"><tbody>
+    <tr><td style="padding:28px 20px 0">
+      <h2 class="heading rule" style="margin:0">Publications</h2>
+      <p class="meta" style="margin:8px 0 0">* equal contribution</p>
+    </td></tr>
+  </tbody></table>
+
+  <table class="inner paper"><tbody>
+
+    <tr><td colspan="2" style="padding:22px 20px 0"><h3 class="group">Accepted</h3></td></tr>
+
+    <tr>
+      <td style="padding:20px;width:25%;vertical-align:middle">
+        <div class="one">
+          <img class="contain" src="images/simpa.jpg" alt="SIMPA architecture">
+        </div>
+      </td>
+      <td style="padding:20px;width:75%;vertical-align:middle">
+        <a href="https://aclanthology.org/2026.emnlp-main.726/"><span class="papertitle">S<span class="sc">IMPA</span>: Restricting What Experts See, Not What They Produce, in MoE-PEFT</span></a>
+        <br>
+        <strong>Pham Tri Quang</strong>, Khoa Tran, Giang Do, Hung Le, Truyen Tran, Tho Quan
+        <br>
+        <span class="venue">EMNLP 2026 Main Conference</span>
+        <br>
+        <a href="https://aclanthology.org/2026.emnlp-main.726.pdf">paper</a>
+        /
+        <a href="https://github.com/triquang26/simpa">code</a>
+        <p>I created <b>a state-of-the-art PEFT method</b> for fine-tuning LLMs with a mixture of LoRA experts. The experts usually become redundant because they all see the same input, so I give each one a different part of it. SIMPA has the best average among the PEFT methods we compared on seven reasoning tasks (86.2% with LLaMA-3 8B, 3.9 points above MixDoRA), and it matches full fine-tuning on GSM8K.</p>
+      </td>
+    </tr>
+
+    <tr>
+      <td style="padding:20px;width:25%;vertical-align:middle">
+        <div class="one">
+          <video class="cover" src="images/roboworm.mp4" poster="images/roboworm.jpg" autoplay muted loop playsinline></video>
+        </div>
+      </td>
+      <td style="padding:20px;width:75%;vertical-align:middle">
+        <a href="https://roboworm.github.io/roboworm/"><span class="papertitle">R<span class="sc">obo</span>W<span class="sc">or</span>M: Evaluating Movement Realism, Consistency and Acceleration Effects in Embodied Video World Models</span></a>
+        <br>
+        Doanh Le Thien*, Viet-Thanh Nguyen*, <strong>Pham Tri Quang</strong>*, &hellip;, Gim Hee Lee, James Zou, Jan Peters, Duy M. H. Nguyen, Ngo Anh Vien
+        <br>
+        <span class="venue">CoRL 2026 Workshop Spotlight</span>, <em>Do Robots Need World Models?</em>
+        <br>
+        <a href="https://roboworm.github.io/roboworm/">project page</a>
+        /
+        <a href="https://arxiv.org/abs/2610.33807">arXiv</a>
+        /
+        <a href="https://github.com/cair-vinuni/roboworm">code</a>
+        <p>We built a benchmark that checks whether videos from robot world models follow physics, using 1,605 real episodes from 5 robot embodiments. We also study how 9 acceleration methods affect the quality of 3 world models.</p>
+      </td>
+    </tr>
+
+    <tr>
+      <td style="padding:20px;width:25%;vertical-align:middle">
+        <div class="one">
+          <video class="cover" src="images/equivla.mp4" poster="images/equivla.jpg" autoplay muted loop playsinline></video>
+        </div>
+      </td>
+      <td style="padding:20px;width:75%;vertical-align:middle">
+        <a href="https://equivla.github.io/"><span class="papertitle">E<span class="sc">qui</span>VLA: A General Framework for Rotationally Equivariant Vision-Language-Action Models</span></a>
+        <br>
+        Thien-Loc Ha, Quang-Tan Nguyen, &hellip;, <strong>Pham Tri Quang</strong>, &hellip;, Duy M. H. Nguyen, An Thai Le, Ngo Anh Vien
+        <br>
+        <span class="venue">RSS 2026 Workshop</span>, <em>Diffusion Models for RL (Diff4RL)</em>
+        <br>
+        <a href="https://openreview.net/pdf?id=5i6vkpZXNe">paper</a>
+        /
+        <a href="https://equivla.github.io/">project page</a>
+      </td>
+    </tr>
+
+    <tr><td colspan="2" style="padding:22px 20px 0"><h3 class="group">Under review</h3></td></tr>
+
+    <tr>
+      <td style="padding:20px;width:25%;vertical-align:middle">
+        <div class="one">
+          <img class="cover" src="images/r2a_original.jpg" alt="R2A real robot, original scene">
+          <img class="cover two" src="images/r2a_perturbed.jpg" alt="R2A real robot, perturbed scene">
+        </div>
+      </td>
+      <td style="padding:20px;width:75%;vertical-align:middle">
+        <a href="https://retrieve2act.github.io/r2a/"><span class="papertitle">Retrieve to Act: Motion Primitive Graph Retrieval for Robust VLA Execution</span></a>
+        <br>
+        <strong>Pham Tri Quang</strong>*, Bao-Ngoc Dao*, Minh Duc Nguyen, Duc-Duy Nguyen, Hung T. Ho, Linh Dang Le, Trong-Bao Ho, Thien-Loc Ha, Tan Q. Nguyen, Tuan Dam, Vu N. Duong, Daniel Sonntag, Ngan Le, Khoa D. Doan, Jan Peters, An Thai Le, Duy M. H. Nguyen, Vien Anh Ngo
+        <br>
+        <em>Under review</em>
+        <br>
+        <a href="https://retrieve2act.github.io/r2a/">project page</a>
+        /
+        <a href="https://arxiv.org/abs/2610.37215">arXiv</a>
+        <p>VLA models often fail when the scene changes. We build a graph of motions from the robot&rsquo;s own demonstrations and retrieve similar ones at test time, without retraining the model. This improves real-robot success by up to 40% across GR00T N1.7, &pi;0.5 and StableVLA.</p>
+      </td>
+    </tr>
+
+    <tr>
+      <td style="padding:20px;width:25%;vertical-align:middle">
+        <div class="one">
+          <video class="cover" src="images/robo3dsg.mp4" poster="images/robo3dsg.jpg" autoplay muted loop playsinline></video>
+        </div>
+      </td>
+      <td style="padding:20px;width:75%;vertical-align:middle">
+        <a href="https://robo3dsg.github.io/"><span class="papertitle">R<span class="sc">obo</span>3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models</span></a>
+        <br>
+        Huy Hoang Nguyen, Truong Thanh Nguyen, Doanh Le Thien, <strong>Pham Tri Quang</strong>, &hellip;, Duy M. H. Nguyen, Vien Anh Ngo, Ngan Le
+        <br>
+        <em>Under review at CVPR</em>, 2027
+        <br>
+        <a href="https://robo3dsg.github.io/">project page</a>
+        /
+        <a href="https://arxiv.org/abs/2612.09378">arXiv</a>
+        /
+        <a href="https://github.com/Robo3DSG/Robo3DSG">code</a>
+        <p>A benchmark for spatial understanding in VLA models. I co-developed the data generation and trained the VLA models, with 38k demonstrations on a Franka arm and a GR1 humanoid. Models that do well on older benchmarks still pick the wrong object when identical ones are rearranged.</p>
+      </td>
+    </tr>
+
+    <tr>
+      <td style="padding:20px;width:25%;vertical-align:middle">
+        <div class="one">
+          <video class="cover" src="images/phydex.mp4" poster="images/phydex.jpg" autoplay muted loop playsinline></video>
+        </div>
+      </td>
+      <td style="padding:20px;width:75%;vertical-align:middle">
+        <a href="https://uark-aicv.github.io/PhyDEX/"><span class="papertitle">P<span class="sc">hy</span>DEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity</span></a>
+        <br>
+        Hao Vo*, Taisei Hanyu*, Yuki Ikebe*, <strong>Pham Tri Quang</strong>, &hellip;, Duy M. H. Nguyen, Anh Nguyen, Ngan Le
+        <br>
+        <em>Under review at CVPR</em>, 2027
+        <br>
+        <a href="https://uark-aicv.github.io/PhyDEX/">project page</a>
+        /
+        <a href="https://arxiv.org/abs/2611.26565">arXiv</a>
+        /
+        <a href="https://github.com/voanhhao3830/PhyDEX">code</a>
+        <p>A benchmark where the robot has to throw objects, so the policy must account for mass, center of mass and friction. I co-developed the data generation (35k throws) and trained the VLA models. The best model still succeeds on fewer than 3% of the throws.</p>
+      </td>
+    </tr>
+
+    <tr><td colspan="2" style="padding:22px 20px 0"><h3 class="group">Earlier papers</h3></td></tr>
+
+    <tr>
+      <td style="padding:20px;width:25%;vertical-align:middle">
+        <div class="one">
+          <img class="contain" src="images/slide2vid.jpg" alt="Slide2Vid pipeline">
+        </div>
+      </td>
+      <td style="padding:20px;width:75%;vertical-align:middle">
+        <span class="papertitle">S<span class="sc">lide</span>2V<span class="sc">id</span>: Dynamic Video Generation from Static Presentations through Sequential Contextual Refinement</span>
+        <br>
+        <strong>Quang Pham</strong>, Vinh Vu, Anh Nguyen, Thien Pham, Tho Quan
+        <br>
+        <em>MIWAI</em>, 2024
+      </td>
+    </tr>
+
+    <tr>
+      <td style="padding:20px;width:25%;vertical-align:middle"></td>
+      <td style="padding:20px;width:75%;vertical-align:middle">
+        <span class="papertitle">A Comprehensive Review on Data-Driven Methods of Lithium-ion Batteries State-of-Health Forecasting</span>
+        <br>
+        Thien Pham, Hung Bui, Mao Nguyen, Triet Le, <strong>Quang Pham</strong>, Vinh Vu, Tho Quan
+        <br>
+        <em>WIREs Data Mining and Knowledge Discovery</em>
+      </td>
+    </tr>
+
+    <tr>
+      <td style="padding:20px;width:25%;vertical-align:middle"></td>
+      <td style="padding:20px;width:75%;vertical-align:middle">
+        <span class="papertitle">Towards Multiple-View Nested Graph Convolutional Networks for Stable and Robust Lithium-ion Battery Forecasting</span>
+        <br>
+        Thien Pham, Hung Bui, Mao Nguyen, Trong Le, Vinh Vu, <strong>Quang Pham</strong>, Tho Quan
+        <br>
+        <em>Energy Reports</em>
+      </td>
+    </tr>
+
+  </tbody></table>
+
+
+  <table class="inner"><tbody>
+    <tr><td style="padding:20px 20px 6px"><h2 class="heading rule" style="margin:0">Experience</h2></td></tr>
+  </tbody></table>
+  <table class="inner exp"><tbody>
+    <tr>
+      <td><strong>VinRobotics</strong><br>AI Research Engineer, robust and efficient VLA models</td>
+      <td class="when">From Mar 2026</td>
+    </tr>
+    <tr>
+      <td><strong>National University of Singapore</strong>, School of Computing<br>Summer Research Intern with Prof. Anthony Tung: evidence extraction for time-series foundation models</td>
+      <td class="when">Jun &ndash; Sep 2026</td>
+    </tr>
+    <tr>
+      <td><strong>CT UAV</strong><br>Junior AI Engineer with <a href="https://vn.linkedin.com/in/manhduy-nguyen">Dr. Nguyen Manh Duy</a>, path planning for autonomous survey drones</td>
+      <td class="when">Jun &ndash; Dec 2025</td>
+    </tr>
+  </tbody></table>
+
+  <table class="inner"><tbody>
+    <tr><td style="padding:20px 20px 6px"><h2 class="heading rule" style="margin:0">Honors</h2></td></tr>
+    <tr><td style="padding:0 20px 10px">
+      <ul class="honors">
+        <li>NUS Summer Research Internship, 2026</li>
+        <li>HCMUT Incentive Scholarship, 2026; OISP Scholarship, 2025</li>
+        <li>Third Prize, AI Challenge HCMC 2024 (3rd of 780 teams)</li>
+        <li>Top 10 Finalist, Most Technically Advanced Project, RMIT Hack-A-Venture 2024</li>
+      </ul>
+    </td></tr>
+  </tbody></table>
+
+  </div><div class="side">
+
+  <h2 class="heading rule" style="margin:0">New projects</h2>
+
+  <div class="project" id="system0">
+    <a href="https://anon-001-tw.github.io/page/#tquangpj"><video class="wide" src="images/system0.mp4" poster="images/system0.jpg" autoplay muted loop playsinline aria-label="Simulated robot hands hammering a peg, pouring mustard, lifting a crate and turning a screw"></video></a>
+    <a href="https://anon-001-tw.github.io/page/#tquangpj"><span class="papertitle">A System 0 for dexterous robot hands</span></a><br>
+    <strong>Pham Tri Quang</strong>, Duy M. H. Nguyen<br>
+    <a href="https://anon-001-tw.github.io/page/#tquangpj">project page and demos</a>
+    <p>I built a low-level controller for dexterous hands. A language agent sends the commands, and a small network (3.39M parameters) moves the fingers at 20 Hz using a depth camera on the wrist.</p>
+    <p>I trained a teacher policy with <b>PPO in simulation, then distilled it with DAgger</b> into a student that uses wrist depth instead of the object&rsquo;s point cloud. One policy controls six different hands and averages 80% success on 40 simulated tasks, with retries. When Inspire and Paxini are left out of training, it still succeeds in 18 of 20 trials on them.</p>
+  </div>
+
+  <div class="project" id="quiltkv">
+    <a href="https://quiltkv.github.io/"><video class="wide" src="images/quiltkv.mp4" poster="images/quiltkv.jpg" autoplay muted loop playsinline aria-label="24 full caches on one GPU replaced by 384 compressed caches in the same memory"></video></a>
+    <a href="https://quiltkv.github.io/"><span class="papertitle">QuiltKV: Learning to Evict and Restore for Query-Agnostic KV Cache Compression</span></a><br>
+    <strong>Pham Tri Quang</strong>, Duy M. H. Nguyen<br>
+    <a href="https://quiltkv.github.io/">project page and video</a>
+    <p>The KV cache of an LLM gets very large on long documents. I trained a compressor that <b>keeps only 5% of the cache</b> and adds a few learned entries to make up for what was removed.</p>
+    <p>It is <b>state of the art on RULER-4K</b> with Qwen3-8B, and one A100 can serve 384 documents at once instead of 24.</p>
+  </div>
+
+  </div></div>
+
+  <table class="inner"><tbody>
+    <tr>
+      <td style="padding:20px">
+        <p style="text-align:right;font-size:small;">
+          Also published as Quang Pham. Website template from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a>.
+        </p>
+      </td>
+    </tr>
+  </tbody></table>
+
+</td></tr></tbody></table>
+</body>
+</html>
